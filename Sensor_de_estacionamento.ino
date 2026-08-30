@@ -27,20 +27,20 @@ void loop(){
   int distancia = tempo*0.034/2;
   
   //condições de distancia
-  if(distancia>=50 && distancia>0){
+  if(distancia>35){//Alerta de que esta longe
    digitalWrite( led1,HIGH);
    digitalWrite( led2,LOW);
    digitalWrite( led3,LOW);
    digitalWrite( buzzer,LOW);
     
   }
-  else if(distancia>=35 && distancia>0){
+  else if(distancia<=35 && distancia>=20){//Alerta de que esta se aproximando
     digitalWrite(led2,HIGH);
     digitalWrite( led1,LOW);
     digitalWrite( led3,LOW);
     digitalWrite( buzzer,LOW);
   }
-  else if(distancia<20 && distancia>0){
+  else if(distancia<20 && distancia>0){//Alerta de que esta muito perto
    digitalWrite(led3,HIGH);
    delay(100);
    digitalWrite(led3,LOW);
